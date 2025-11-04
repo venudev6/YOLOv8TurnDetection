@@ -1,0 +1,8 @@
+.venv311/
+__pycache__/
+*.pth
+*.zip
+*.log
+runs/
+datasets/
+testDataSets/
